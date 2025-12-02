@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+    content="Deformable Neural Radiance Fields creates free-viewpoint portraits (nerfies) from casually captured videos.">
+  <meta name="keywords" content="Nerfies, D-NeRF, NeRF">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChartQA-X: Generating Explanations for Visual Chart Reasoning</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">ChartQA-X: Generating Explanations for Visual Chart Reasoning</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://shamanthak-hegde.github.io">Shamanthak Hegde</a>,</span>
+              <span class="author-block">
+                <a href="https://pooyanfazli.com">Pooyan Fazli</a>,</span>
+              <span class="author-block">
+                <a href="https://hastiseifi.com">Hasti Seifi</a></span>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">Arizona State University</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- PDF Link. -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/2504.13275" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2504.13275" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fa-solidassasas fa-face-smiling-hands"></i>
+                      <img src="./static/images/ar.svg" alt="img" style="width: 100%; height: 100%" />
+                    </span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+                <!-- Dataset Link. -->
+                <span class="link-block">
+                  <a href="https://huggingface.co/datasets/shamanthakhegde/ChartQA-X"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <img src="./static/images/hf-logo.svg" alt="Hugging Face" style="width: 100%; height: 100%;">
+                    </span>
+                    <span>Dataset</span>
+                  </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero teaser">
+    <div class="container">
+      <div class="hero-body" , style="text-align: center;">
+        <img src="./static/images/Teaser-Final.png" width="80%" alt="alt text"
+          style="width: 50%; object-fit: cover; max-width:50%;"></a>
+        <h2 class="subtitle has-text-centered">
+          ChartQA-X dataset enables training VLMs capable of generating both answers and explanations in response to
+          user questions about charts.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="section">
+    <div class="container">
+      <!-- Abstract. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              The ability to explain complex information from chart images is vital for effective data-driven
+              decision-making. In this work, we address the challenge of generating detailed explanations alongside
+              answering questions about charts. We present ChartQA-X, a comprehensive dataset comprising 30,799 chart
+              samples across four chart types, each paired with contextually relevant questions, answers, and
+              explanations. Explanations are generated and selected based on metrics such as faithfulness,
+              informativeness, coherence, and perplexity. Our human evaluation with 245 participants shows that
+              model-generated explanations in ChartQA-X surpass human-written explanations in accuracy and logic and are
+              comparable in terms of clarity and overall quality. Moreover, models fine-tuned on ChartQA-X show
+              substantial improvements across various metrics, including absolute gains of up to 24.57 points in
+              explanation quality, 18.96 percentage points in question-answering accuracy, and 14.75 percentage points
+              on
+              unseen benchmarks for the same task. By integrating explanatory narratives with answers, our approach
+              enables agents to convey complex visual information more effectively, improving comprehension and greater
+              trust in the generated responses.
+            </p>
+          </div>
+        </div>
+      </div>
+  </section>
+  <!--/ Abstract. -->
+
+  <section class="section">
+    <div class="container">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">ChartQA-X Dataset Creation Pipeline</h2>
+          <div class="content has-text-justified">
+            <center><img class="center" src="./static/images/Methodology-Final-b.png" width="100%"></center>
+            <p>
+              The ChartQA-X pipeline generates and selects high-quality explanations using six VLMs and ROSCOE metrics,
+              followed by correctness checks and evaluations across human studies, benchmarks, and generalization tests.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Quantitative Results</h2>
+          <div class="content has-text-justified">
+            <center><img class="center" src="./static/images/QA_Accuracy.png" width="100%"></center>
+            <p>
+              Question answering accuracy (%), without data table in the input, calculated for different chart and
+              question types (test set only). Best scores are in bold, and second-best scores are underlined.
+            </p>
+          </div>
+
+          <br />
+
+          <div class="content has-text-justified">
+            <center><img class="center" src="./static/images/ROSCOE_Scores.png" width="100%"></center>
+            <p>
+              ROSCOE scores on the ChartQA-X test set without data table in the input. Best scores are in bold, and
+              second-best scores are underlined. FS: Faithfulness Step, FT: Faithfulness Token, IS: Informativeness
+              Step, IC: Informativeness Chain, SRC: Source-Consistency, SFC: Self-Consistency, PS: Perplexity Step,
+              PC:
+              Perplexity Chain, GS: Grammar Step, and AS: Aggregate Score.
+            </p>
+          </div>
+
+          <br />
+
+          <div class="content has-text-justified">
+            <center><img class="center" src="./static/images/Other_datasets.png" width="53%"></center>
+            <p>
+              Generalization results on other chart datasets. Models trained on ChartQA-X transfer more
+              effectively to DVQA, PlotQA, and FigureQA, showing stronger cross-dataset robustness. Best scores are bold
+              and second-best are underlined.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Qualitative Results</h2>
+          <div class="content has-text-justified">
+            <center><img class="center" src="./static/images/Human_Eval_Sample_Final_3.png" width="100%"></center>
+            <p>
+              Examples from our human-study evaluation comparing ChartQA-X explanations with human-written explanations.
+              The top row shows cases where ChartQA-X provides clearer or more accurate reasoning, and the bottom row
+              shows cases where human explanations outperform our model. Likert-scale ratings reflect perceived
+              accuracy, clarity, logic, and overall quality, with highlights marking errors or inconsistencies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Acknowledgement</h2>
+          <div class="content has-text-justified">
+            This research was supported by the National Eye Institute (NEI) of the National Institutes of Health (NIH)
+            under award number R01EY034562. The content is solely the responsibility of the authors and does not
+            necessarily represent the official views of the NIH. The authors thank Research Computing (RC) at Arizona
+            State University (ASU) for providing the computing resources used in this work.
+          </div>
+        </div>
+      </div>
+  </section>
+
+
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>
+    @article{hegde2025chartqa,
+      title   = {ChartQA-X: Generating Explanations for Visual Chart Reasoning},
+      author  = {Hegde, Shamanthak and Fazli, Pooyan and Seifi, Hasti},
+      journal = {arXiv preprint arXiv:2504.13275},
+      year    = {2025}
+    }
+    </code></pre>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              Based on the following <a href="http://nerfies.github.io">template</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
