@@ -155,3 +155,16 @@ body {
 #interpolation-image-wrapper img {
   border-radius: 5px;
 }
+
+.venue-badge {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #4a4a4a;
+  letter-spacing: 0.01em;
+  margin-bottom: 0.65rem;
+}
+
+@media screen and (max-width: 640px) {
+  .venue-badge { font-size: 1.2rem; }
+}
